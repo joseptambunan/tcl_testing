@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Purista';
+    src: local('Purista Light'), local('Purista-Light'),
+        url('Purista-Light.woff2') format('woff2'),
+        url('Purista-Light.woff') format('woff'),
+        url('Purista-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+  }
